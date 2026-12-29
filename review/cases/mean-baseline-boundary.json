@@ -1,0 +1,8 @@
+{
+  "topic": "Mean baseline",
+  "setup": "Use a tiny synthetic training set with no identifiers",
+  "exercise": "Predict the mean of 2, 4 and 9",
+  "expect": "The baseline predicts 5",
+  "variant": "Boundary",
+  "verify": "Reduce the fixture to the smallest valid case. Derive its expected result before testing it."
+}
