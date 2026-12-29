@@ -1,0 +1,8 @@
+{
+  "topic": "Precision",
+  "setup": "Use a tiny synthetic training set with no identifiers",
+  "exercise": "Evaluate three true positives and one false positive",
+  "expect": "Precision is 0.75",
+  "variant": "Boundary",
+  "verify": "Reduce the fixture to the smallest valid case. Derive its expected result before testing it."
+}
