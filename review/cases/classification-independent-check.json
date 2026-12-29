@@ -1,0 +1,8 @@
+{
+  "topic": "Classification",
+  "setup": "Use a tiny synthetic training set with no identifiers",
+  "exercise": "Score labels A B B against predictions A A B",
+  "expect": "Accuracy is two thirds",
+  "variant": "Independent check",
+  "verify": "Compute the same result with a second method or reference implementation and reconcile any discrepancy."
+}
