@@ -1,0 +1,8 @@
+{
+  "topic": "Scaling",
+  "setup": "Use a tiny synthetic training set with no identifiers",
+  "exercise": "Min-max scale 6 with training range 2 to 10",
+  "expect": "The result is 0.5",
+  "variant": "Repeatability",
+  "verify": "Repeat the exercise twice with identical inputs and fixed randomness. Compare the relevant outputs and account for any variation."
+}
