@@ -1,0 +1,8 @@
+{
+  "topic": "Precision",
+  "setup": "Use a tiny synthetic training set with no identifiers",
+  "exercise": "Evaluate three true positives and one false positive",
+  "expect": "Precision is 0.75",
+  "variant": "Regression",
+  "verify": "Create a minimal failing example for the most likely mistake. Write an assertion that accepts the reference behavior and rejects that mistake."
+}
