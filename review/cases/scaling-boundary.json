@@ -1,0 +1,8 @@
+{
+  "topic": "Scaling",
+  "setup": "Use a tiny synthetic training set with no identifiers",
+  "exercise": "Min-max scale 6 with training range 2 to 10",
+  "expect": "The result is 0.5",
+  "variant": "Boundary",
+  "verify": "Reduce the fixture to the smallest valid case. Derive its expected result before testing it."
+}
