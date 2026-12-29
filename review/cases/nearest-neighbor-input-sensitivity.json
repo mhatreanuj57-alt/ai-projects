@@ -1,0 +1,8 @@
+{
+  "topic": "Nearest neighbor",
+  "setup": "Use a tiny synthetic training set with no identifiers",
+  "exercise": "Classify 8 using labeled points 1 red and 10 blue",
+  "expect": "The closest point is blue",
+  "variant": "Input sensitivity",
+  "verify": "Change one input while holding all others fixed. Predict the change, then compare it with the observed result."
+}
