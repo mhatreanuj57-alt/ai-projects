@@ -1,0 +1,8 @@
+{
+  "topic": "Classification",
+  "setup": "Use a tiny synthetic training set with no identifiers",
+  "exercise": "Score labels A B B against predictions A A B",
+  "expect": "Accuracy is two thirds",
+  "variant": "Counterexample",
+  "verify": "Construct a plausible wrong answer by changing one assumption. Identify the first observable difference from the expected result."
+}
