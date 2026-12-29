@@ -1,0 +1,8 @@
+{
+  "topic": "Precision",
+  "setup": "Use a tiny synthetic training set with no identifiers",
+  "exercise": "Evaluate three true positives and one false positive",
+  "expect": "Precision is 0.75",
+  "variant": "Independent check",
+  "verify": "Compute the same result with a second method or reference implementation and reconcile any discrepancy."
+}
