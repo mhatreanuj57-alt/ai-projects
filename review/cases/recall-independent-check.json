@@ -1,0 +1,8 @@
+{
+  "topic": "Recall",
+  "setup": "Use a tiny synthetic training set with no identifiers",
+  "exercise": "Evaluate two true positives and three missed positives",
+  "expect": "Recall is 0.4",
+  "variant": "Independent check",
+  "verify": "Compute the same result with a second method or reference implementation and reconcile any discrepancy."
+}
