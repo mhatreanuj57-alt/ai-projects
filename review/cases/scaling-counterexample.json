@@ -1,0 +1,8 @@
+{
+  "topic": "Scaling",
+  "setup": "Use a tiny synthetic training set with no identifiers",
+  "exercise": "Min-max scale 6 with training range 2 to 10",
+  "expect": "The result is 0.5",
+  "variant": "Counterexample",
+  "verify": "Construct a plausible wrong answer by changing one assumption. Identify the first observable difference from the expected result."
+}
