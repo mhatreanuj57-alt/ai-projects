@@ -1,0 +1,8 @@
+{
+  "topic": "Nearest neighbor",
+  "setup": "Use a tiny synthetic training set with no identifiers",
+  "exercise": "Classify 8 using labeled points 1 red and 10 blue",
+  "expect": "The closest point is blue",
+  "variant": "Boundary",
+  "verify": "Reduce the fixture to the smallest valid case. Derive its expected result before testing it."
+}
