@@ -1,0 +1,8 @@
+{
+  "topic": "Mean baseline",
+  "setup": "Use a tiny synthetic training set with no identifiers",
+  "exercise": "Predict the mean of 2, 4 and 9",
+  "expect": "The baseline predicts 5",
+  "variant": "Input sensitivity",
+  "verify": "Change one input while holding all others fixed. Predict the change, then compare it with the observed result."
+}
