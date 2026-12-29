@@ -1,0 +1,8 @@
+{
+  "topic": "Mean baseline",
+  "setup": "Use a tiny synthetic training set with no identifiers",
+  "exercise": "Predict the mean of 2, 4 and 9",
+  "expect": "The baseline predicts 5",
+  "variant": "Repeatability",
+  "verify": "Repeat the exercise twice with identical inputs and fixed randomness. Compare the relevant outputs and account for any variation."
+}
