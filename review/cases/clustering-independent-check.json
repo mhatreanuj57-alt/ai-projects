@@ -1,0 +1,8 @@
+{
+  "topic": "Clustering",
+  "setup": "Use a tiny synthetic training set with no identifiers",
+  "exercise": "Update centroids for groups [1,3] and [8,10]",
+  "expect": "The new centers are 2 and 9",
+  "variant": "Independent check",
+  "verify": "Compute the same result with a second method or reference implementation and reconcile any discrepancy."
+}
