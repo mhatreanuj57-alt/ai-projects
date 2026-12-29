@@ -1,0 +1,8 @@
+{
+  "topic": "Precision",
+  "setup": "Use a tiny synthetic training set with no identifiers",
+  "exercise": "Evaluate three true positives and one false positive",
+  "expect": "Precision is 0.75",
+  "variant": "Counterexample",
+  "verify": "Construct a plausible wrong answer by changing one assumption. Identify the first observable difference from the expected result."
+}
