@@ -1,0 +1,8 @@
+{
+  "topic": "Clustering",
+  "setup": "Use a tiny synthetic training set with no identifiers",
+  "exercise": "Update centroids for groups [1,3] and [8,10]",
+  "expect": "The new centers are 2 and 9",
+  "variant": "Counterexample",
+  "verify": "Construct a plausible wrong answer by changing one assumption. Identify the first observable difference from the expected result."
+}
