@@ -1,0 +1,8 @@
+{
+  "topic": "Mean baseline",
+  "setup": "Use a tiny synthetic training set with no identifiers",
+  "exercise": "Predict the mean of 2, 4 and 9",
+  "expect": "The baseline predicts 5",
+  "variant": "Worked example",
+  "verify": "Trace the fixture by hand. Record the intermediate values and compare the final result with the stated expectation."
+}
