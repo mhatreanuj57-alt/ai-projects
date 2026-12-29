@@ -1,0 +1,8 @@
+{
+  "topic": "Nearest neighbor",
+  "setup": "Use a tiny synthetic training set with no identifiers",
+  "exercise": "Classify 8 using labeled points 1 red and 10 blue",
+  "expect": "The closest point is blue",
+  "variant": "Counterexample",
+  "verify": "Construct a plausible wrong answer by changing one assumption. Identify the first observable difference from the expected result."
+}
