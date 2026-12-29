@@ -1,0 +1,8 @@
+{
+  "topic": "Classification",
+  "setup": "Use a tiny synthetic training set with no identifiers",
+  "exercise": "Score labels A B B against predictions A A B",
+  "expect": "Accuracy is two thirds",
+  "variant": "Worked example",
+  "verify": "Trace the fixture by hand. Record the intermediate values and compare the final result with the stated expectation."
+}
