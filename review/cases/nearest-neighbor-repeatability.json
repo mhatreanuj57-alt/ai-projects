@@ -1,0 +1,8 @@
+{
+  "topic": "Nearest neighbor",
+  "setup": "Use a tiny synthetic training set with no identifiers",
+  "exercise": "Classify 8 using labeled points 1 red and 10 blue",
+  "expect": "The closest point is blue",
+  "variant": "Repeatability",
+  "verify": "Repeat the exercise twice with identical inputs and fixed randomness. Compare the relevant outputs and account for any variation."
+}
