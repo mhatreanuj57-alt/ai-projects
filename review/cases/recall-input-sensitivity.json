@@ -1,0 +1,8 @@
+{
+  "topic": "Recall",
+  "setup": "Use a tiny synthetic training set with no identifiers",
+  "exercise": "Evaluate two true positives and three missed positives",
+  "expect": "Recall is 0.4",
+  "variant": "Input sensitivity",
+  "verify": "Change one input while holding all others fixed. Predict the change, then compare it with the observed result."
+}
