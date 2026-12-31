@@ -23,3 +23,9 @@ Recall is zero. Precision has a zero denominator, so label it undefined or docum
 A model gets 90 of 100 English examples right and 4 of 10 Marathi examples right.
 
 Overall accuracy is 94/110. Giving both languages equal weight yields 65%. Report the sample sizes beside those figures.
+
+## Check repeatability across splits
+
+Run the same pipeline with three recorded split seeds. Keep preprocessing and thresholds fixed.
+
+Report the score range and inspect the smallest class in each split before interpreting a one-point gain.
