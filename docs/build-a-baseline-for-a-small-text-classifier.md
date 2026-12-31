@@ -17,3 +17,9 @@ Check that the intersection of training and evaluation ticket IDs is empty. Keep
 In a training sample of 80 routine and 20 urgent tickets, the most frequent class is routine.
 
 Always predicting routine scores 80% on this sample while missing every urgent case. Record both numbers before training.
+
+## Build a word count baseline
+
+Fit a word-count vocabulary on training tickets. Transform held-out messages using that frozen vocabulary.
+
+A new word in evaluation must leave the feature dimension unchanged. Count messages with no known words separately.
