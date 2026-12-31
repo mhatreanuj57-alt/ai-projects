@@ -11,3 +11,9 @@ Precision is 9/12, or 75%. The remaining three alerts consume review time.
 A team records 15 incidents. The system flags nine of them.
 
 Recall is 9/15, or 60%. Examine the six misses separately from false alarms.
+
+## Handle empty predictions
+
+A validation batch contains four urgent requests but the model raises no alerts.
+
+Recall is zero. Precision has a zero denominator, so label it undefined or document the reporting convention.
