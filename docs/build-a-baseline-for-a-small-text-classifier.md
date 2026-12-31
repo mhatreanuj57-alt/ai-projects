@@ -23,3 +23,9 @@ Always predicting routine scores 80% on this sample while missing every urgent c
 Fit a word-count vocabulary on training tickets. Transform held-out messages using that frozen vocabulary.
 
 A new word in evaluation must leave the feature dimension unchanged. Count messages with no known words separately.
+
+## Choose a review threshold
+
+On a validation set compare cutoffs of 0.5 and 0.8 for the same urgency scores.
+
+Count missed urgent tickets and total referrals at each cutoff. Freeze the choice before inspecting final test labels.
