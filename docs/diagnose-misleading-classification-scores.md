@@ -17,3 +17,9 @@ Recall is 9/15, or 60%. Examine the six misses separately from false alarms.
 A validation batch contains four urgent requests but the model raises no alerts.
 
 Recall is zero. Precision has a zero denominator, so label it undefined or document the reporting convention.
+
+## Compare cohorts with unequal sizes
+
+A model gets 90 of 100 English examples right and 4 of 10 Marathi examples right.
+
+Overall accuracy is 94/110. Giving both languages equal weight yields 65%. Report the sample sizes beside those figures.
